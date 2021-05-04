@@ -1,1 +1,1 @@
-![Grocery App Schema](https://imgur.com/LLrUzuo)
+![Grocery App Schema](https://i.imgur.com/LLrUzuo.png)
