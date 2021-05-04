@@ -1,1 +1,0 @@
-![Grocery App Schema](https://i.imgur.com/LLrUzuo.png)
