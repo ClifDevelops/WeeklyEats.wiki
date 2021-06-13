@@ -9,3 +9,5 @@
 # Stretch Goals
 * A user can plan their meals on a calendar.
 * A user can browser other users' meal ideas.
+* A user can add images to their meals.
+* Sortable grocery list.
