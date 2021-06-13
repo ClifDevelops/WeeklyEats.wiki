@@ -1,4 +1,4 @@
->## Front-end Routes
+>## Frontend Routes
 >>### /Splash
 >>>* Login form, signup form, short explanation of app concept
 >>### /Homepage
